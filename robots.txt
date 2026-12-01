@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nurirecipes.com/sitemap.xml
+Sitemap: https://www.nurirecipes.com/sitemap.xml
