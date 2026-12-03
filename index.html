@@ -41,6 +41,14 @@
     .feature-cutout img{display:block;width:min(400px,100%);height:auto}
     @media(max-width:1050px){.shot-frame{width:230px}.hero-shots .hero-phone-center .shot-frame{width:255px}}
     @media(max-width:760px){.hero-real-ui.hero-shots{min-height:470px}.shot-frame{width:190px;border-width:7px;border-radius:34px}.shot-frame img{border-radius:27px}.hero-shots .hero-phone-center .shot-frame{width:215px}.hero-real-ui.hero-shots .hero-phone-center{transform:translateX(-50%)}.hero-real-ui.hero-shots .hero-phone-left{left:-50px;transform:rotate(-5deg)}.hero-real-ui.hero-shots .hero-phone-right{right:-50px;transform:rotate(5deg)}.feature-shot-wrap .shot-frame{width:250px}}
+    .hero-bubble{position:absolute;z-index:6;display:inline-flex;align-items:center;gap:7px;padding:12px 19px;border-radius:999px;font:600 15px/1 'Plus Jakarta Sans',sans-serif;white-space:nowrap;box-shadow:0 12px 26px rgba(28,27,24,.14)}
+    .bubble-green{background:#476a4f;color:#fff}
+    .bubble-cream{background:#fbf3e3;color:#33513f}
+    .bubble-pink{background:#e8a09b;color:#2b2a25}
+    .hero-bubble.b1{left:-14px;top:55%;transform:rotate(-3deg)}
+    .hero-bubble.b2{left:50%;top:16%;transform:translateX(-10%) rotate(2deg)}
+    .hero-bubble.b3{right:-4px;top:63%;transform:rotate(-2deg)}
+    @media(max-width:760px){.hero-bubble{font-size:12px;padding:9px 13px}.hero-bubble.b1{left:4px;top:40%}.hero-bubble.b2{top:12%;transform:translateX(-30%) rotate(2deg)}.hero-bubble.b3{right:4px;top:66%}}
     .btn-store{gap:10px}
     .btn-store svg{width:18px;height:18px;flex:0 0 18px}
     .cta-sub-link{display:block;margin-top:16px;color:#fff;opacity:.85;text-decoration:underline;font-size:14px}
@@ -79,6 +87,9 @@
         <div class="hero-phone hero-phone-left"><div class="shot-frame"><img src="assets/app-log.jpg" alt="Nuri meal check-in: log what you ate and how you feel" width="640" height="1391"></div></div>
         <div class="hero-phone hero-phone-center"><div class="shot-frame"><img src="assets/app-meal-plan.jpg" alt="Nuri meal plan for the week, with breakfast and lunch planned" width="640" height="1391"></div></div>
         <div class="hero-phone hero-phone-right"><div class="shot-frame"><img src="assets/app-saved.jpg" alt="Nuri saved recipes, including High Fibre Smoothie and Pumpkin Mac and Cheese" width="640" height="1391"></div></div>
+        <span class="hero-bubble bubble-green b1" aria-hidden="true">✦ Check in after meals</span>
+        <span class="hero-bubble bubble-cream b2" aria-hidden="true">✦ Plan your week in minutes</span>
+        <span class="hero-bubble bubble-pink b3" aria-hidden="true">♡ Save recipes you love</span>
       </div>
     </div>
   </section>
