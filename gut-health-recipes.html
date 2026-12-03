@@ -24,10 +24,9 @@
     .brand-logo{display:block;line-height:0}
     .brand-logo img{display:block;height:36px;width:auto;max-width:none}
     @media(max-width:760px){.brand-logo img{height:30px}}
-    /* "Coming soon" stand-in for app links until launch */
-    .btn-soon{background:#f8d4d1;color:var(--green-dark);cursor:default;pointer-events:none}
-    .btn-soon:hover{transform:none}
-    .btn-soon-light{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.5)}
+    /* App Store buttons */
+    .btn-store{gap:10px}
+    .btn-store svg{width:18px;height:18px;flex:0 0 18px}
     .cta-sub-link{display:block;margin-top:16px;color:#fff;opacity:.85;text-decoration:underline;font-size:14px}
     /* Condition pills in Why Nuri (the matching rules in landingpage.css are not being applied) */
     .mission-condition-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;padding-top:30px;border-top:1px solid #e8e0d5}
@@ -49,7 +48,7 @@
       <a href="/chronically">Chronically</a>
       <a href="/#why">About</a>
     </nav>
-    <div class="nav-actions"><span class="btn btn-small btn-soon" aria-label="Nuri app coming soon">App coming soon</span></div>
+    <div class="nav-actions"><a class="btn btn-small btn-primary" href="https://apps.apple.com/us/app/nuri-recipes/id6808323074" target="_blank" rel="noopener" aria-label="Download Nuri on the App Store">Get the app</a></div>
   </div>
 </header>
 
@@ -67,7 +66,7 @@
     </div>
   </section>
 
-  <section class="final-cta"><div class="container cta-box"><p class="eyebrow light">NURI</p><h2>Food should support your life.<br><em>Not take it over.</em></h2><p>Personalized recipes, weekly planning, shopping, and nutrition support built around the health conditions women actually manage. The Nuri app is launching soon.</p><a class="btn btn-soon btn-soon-light" href="/" style="pointer-events:auto;cursor:pointer">Explore Nuri</a><a class="cta-sub-link" href="/#chronically">Join the newsletter to hear when we launch →</a></div></section>
+  <section class="final-cta"><div class="container cta-box"><p class="eyebrow light">NURI</p><h2>Food should support your life.<br><em>Not take it over.</em></h2><p>Personalized recipes, weekly planning, shopping, and nutrition support built around the health conditions women actually manage. Now on the App Store.</p><a class="btn btn-light btn-store" href="https://apps.apple.com/us/app/nuri-recipes/id6808323074" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download on the App Store</a><a class="cta-sub-link" href="/">Explore Nuri →</a></div></section>
 </main>
 
 <footer class="footer"><div class="container footer-grid"><a class="brand footer-brand" href="/">nuri<span>.</span></a><p>Food that works for your body.</p><div class="footer-links"><a href="/#why">Why Nuri</a><a href="/#recipes">Recipes</a><a href="/chronically">Chronically</a><a href="/pcos-recipes">PCOS recipes</a><a href="/endometriosis-recipes">Endometriosis recipes</a><a href="/gut-health-recipes">Gut health recipes</a><a href="/privacy">Privacy</a></div></div></footer>

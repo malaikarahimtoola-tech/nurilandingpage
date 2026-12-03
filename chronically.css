@@ -2661,3 +2661,17 @@ a.topic-item {
         padding: 22px 20px;
     }
 }
+
+/* What's cooking with four items (edition #6+): 2 x 2 grid */
+.whats-cooking-grid--four{grid-template-columns:repeat(2,1fr)}
+.whats-cooking-grid--four article,
+.whats-cooking-grid--four article:nth-child(3){grid-column:auto;min-height:300px;border-top:0;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.whats-cooking-grid--four article:nth-child(2n){border-right:0}
+.whats-cooking-grid--four article:nth-child(n+3){border-bottom:0}
+@media (max-width: 700px){
+    .whats-cooking-grid--four{grid-template-columns:1fr}
+    .whats-cooking-grid--four article,
+    .whats-cooking-grid--four article:nth-child(3),
+    .whats-cooking-grid--four article:nth-child(n+3){min-height:auto;border-right:0;border-bottom:1px solid var(--line)}
+    .whats-cooking-grid--four article:last-child{border-bottom:0}
+}

@@ -5,7 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Nuri — Food that works with your body</title>
-  <meta name="description" content="Condition-specific recipes by registered dietitians for women managing PCOS, endometriosis, insulin resistance and IBS-IBD. The Nuri app is launching soon.">
+  <meta name="description" content="Condition-specific recipes by registered dietitians for women managing PCOS, endometriosis, insulin resistance and IBS-IBD. Get the Nuri app on the App Store.">
   <link rel="canonical" href="https://www.nurirecipes.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Nuri">
@@ -27,10 +27,14 @@
     .brand-logo{display:block;line-height:0}
     .brand-logo img{display:block;height:36px;width:auto;max-width:none}
     @media(max-width:760px){.brand-logo img{height:30px}}
-    /* "Coming soon" stand-in for app links until launch */
-    .btn-soon{background:#f8d4d1;color:var(--green-dark);cursor:default;pointer-events:none}
-    .btn-soon:hover{transform:none}
-    .btn-soon-light{background:rgba(255,255,255,.18);color:#fff;border:1px solid rgba(255,255,255,.5)}
+    /* App Store buttons */
+    /* Hero: real App Store screens in place of the HTML phone mockups */
+    .hero-real-ui.hero-shots{margin-right:0}
+    .hero-shots .hero-phone-left{left:10px}.hero-shots .hero-phone-right{right:10px}
+    .hero-shots .hero-shot{display:block;width:255px;height:auto;border-radius:30px;box-shadow:0 24px 52px rgba(28,27,24,.18)}
+    @media(max-width:760px){.hero-shots .hero-shot{width:250px}}
+    .btn-store{gap:10px}
+    .btn-store svg{width:18px;height:18px;flex:0 0 18px}
     .cta-sub-link{display:block;margin-top:16px;color:#fff;opacity:.85;text-decoration:underline;font-size:14px}
     /* Condition pills in Why Nuri (the matching rules in landingpage.css are not being applied) */
     .mission-condition-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px;padding-top:30px;border-top:1px solid #e8e0d5}
@@ -48,7 +52,7 @@
       <a href="#why">About</a>
       <a href="/for-clinics">For clinics</a>
     </nav>
-    <div class="nav-actions"><span class="btn btn-small btn-soon" aria-label="Nuri app coming soon">App coming soon</span></div>
+    <div class="nav-actions"><a class="btn btn-small btn-primary" href="https://apps.apple.com/us/app/nuri-recipes/id6808323074" target="_blank" rel="noopener" aria-label="Download Nuri on the App Store">Get the app</a></div>
   </div>
 </header>
 
@@ -59,48 +63,20 @@
         <p class="eyebrow">NUTRITION MADE FOR REAL LIFE</p>
         <h1>Food that works<br><em>with your body.</em></h1>
         <p class="hero-text">Personalized recipes, weekly planning, shopping, symptom tracking, and RD-backed nutrition support — all in one app built for women with chronic conditions.</p>
-        <div class="hero-actions"><span class="btn btn-soon">App coming soon</span><a href="#why" class="inline-link">See how it works <span>→</span></a></div>
+        <div class="hero-actions"><a class="btn btn-primary btn-store" href="https://apps.apple.com/us/app/nuri-recipes/id6808323074" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download on the App Store</a><a href="#why" class="inline-link">See how it works <span>→</span></a></div>
         <div class="trust-row"><span class="trust-stars">★★★★★</span><span><strong>RD-backed recipes</strong> · Built for women's health</span></div>
       </div>
 
-      <div class="hero-visual hero-real-ui" aria-label="Nuri app screens">
-
-        <div class="hero-phone hero-phone-left"><div class="phone"><div class="notch"></div><div class="status"><span>9:41</span><span>••••</span></div><div class="screen">
-          <div class="h1t">This Week</div>
-          <div class="cycle-banner"><span style="font-size:16px">🌙</span><div><div class="t">Cycle Phase: Menstrual</div><div class="s">Recommendations adjusted for this phase</div></div></div>
-          <div class="stat-row"><div class="stat"><b>6</b><span>Recipes</span></div><div class="stat"><b>3</b><span>Cook Days</span></div></div>
-          <div class="h2t">Fri · Today</div>
-          <div class="card"><div class="t">High Fibre Smoothie</div><div class="s">Claire Nanda · 5 min</div></div>
-          <div class="card"><div class="t">Greek Orzo Pasta Salad</div><div class="s">Claire Nanda</div></div>
-          <div class="h2t">Sat</div>
-          <div class="card"><div class="t">Cinnamon Almond Pancakes</div><div class="s">Alysse Vocca · 15 min</div></div>
-          <div class="card"><div class="t">Tuscan Beef Pasta</div><div class="s">Lyndsay Lang · 30 min</div></div>
-        </div><div class="navbar"><div class="navitem active"><span class="nav-glyph">⌂</span><span>Week</span></div><div class="navitem"><span class="nav-glyph">⊞</span><span>Recipes</span></div><div class="navitem"><span class="nav-glyph">⌑</span><span>Shop</span></div><div class="navitem"><span class="nav-glyph">▤</span><span>Journal</span></div><div class="navitem"><span class="nav-glyph">○</span><span>Profile</span></div></div></div></div>
-
-        <div class="hero-phone hero-phone-center"><div class="phone"><div class="notch"></div><div class="status"><span>9:41</span><span>••••</span></div><div class="screen">
-          <div class="h1t">Recipes</div>
-          <div class="mag-card real-mag-card recipe-photo-card orzo-photo"><div class="mag-topbtns"><div class="circ-btn">⌕</div><div class="circ-btn">♡</div></div><div class="art recipe-art"><img src="assets/Greek_Orzo_Pasta_Salad.jpg" alt="Greek Orzo Pasta Salad"></div><div class="scrim"></div><div class="content"><div class="mag-tag">✓ Fits You</div><div class="mag-title">Greek Orzo Pasta Salad</div><div class="mag-byline">Claire Nanda, RD</div><div class="mag-meta"><span class="mag-stars">★★★★★</span><span>4.7 · 214 reviews</span></div></div><div class="mag-viewbtn">View Recipe ›</div></div>
-          <div class="mag-dots"><div class="mag-dot active"></div><div class="mag-dot"></div><div class="mag-dot"></div><div class="mag-dot"></div></div>
-          <div class="swipe-caption">Swipe for High Fibre Smoothie, Tuscan Beef Pasta…</div>
-          <div class="hero-recipe-actions"><div class="chip">♡ Saved</div><div class="chip">Browse All Recipes →</div></div>
-          <div class="chiprow"><div class="chip active">Breakfast</div><div class="chip">Lunch</div><div class="chip">Dinner</div><div class="chip">Snack</div></div>
-        </div><div class="navbar"><div class="navitem"><span class="nav-glyph">⌂</span><span>Week</span></div><div class="navitem active"><span class="nav-glyph">⊞</span><span>Recipes</span></div><div class="navitem"><span class="nav-glyph">⌑</span><span>Shop</span></div><div class="navitem"><span class="nav-glyph">▤</span><span>Journal</span></div><div class="navitem"><span class="nav-glyph">○</span><span>Profile</span></div></div></div></div>
-
-        <div class="hero-phone hero-phone-right"><div class="phone"><div class="notch"></div><div class="status"><span>9:41</span><span>••••</span></div><div class="screen">
-          <div class="real-detail-hero detail-photo-hero"><div class="detail-topbtns"><div class="circ-btn">‹</div><div class="circ-btn filled">♥</div></div><img src="assets/sweet_potato_hash.jpg" alt="Sweet Potato Egg Hash" class="detail-hero-photo"></div>
-          <div class="detail-eyebrow">✓ Fits You</div><div class="detail-title">Sweet Potato Egg Hash</div>
-          <div class="detail-byline-row"><span class="s">Alysse Vocca, RD</span><span class="detail-rating"><span class="mag-stars">★</span> 4.8 · 132</span></div>
-          <div class="stat-icons"><div class="si"><span class="mini-icon">◷</span><b>20 min</b><span>Time</span></div><div class="si"><span class="mini-icon">⌑</span><b>7</b><span>Ingredients</span></div><div class="si"><span class="mini-icon">◌</span><b>Easy</b><span>Difficulty</span></div></div>
-          <div class="tab-row"><div class="tab">Ingredients</div><div class="tab active">Directions</div><div class="tab">Reviews</div></div>
-          <div class="dir-row"><div class="dir-num">1</div><div class="dir-text">Heat olive oil in a large skillet over medium-high heat.</div></div>
-          <div class="dir-row"><div class="dir-num">2</div><div class="dir-text">Add diced sweet potato, cover, and cook 8–10 min, stirring occasionally.</div></div>
-          <div class="dir-row"><div class="dir-num">3</div><div class="dir-text">Add bell pepper and cook until softened.</div></div>
-        </div><div class="navbar"><div class="navitem"><span class="nav-glyph">⌂</span><span>Week</span></div><div class="navitem active"><span class="nav-glyph">⊞</span><span>Recipes</span></div><div class="navitem"><span class="nav-glyph">⌑</span><span>Shop</span></div><div class="navitem"><span class="nav-glyph">▤</span><span>Journal</span></div><div class="navitem"><span class="nav-glyph">○</span><span>Profile</span></div></div></div></div>
+      <div class="hero-visual hero-real-ui hero-shots" aria-label="Nuri app screens">
+        <div class="hero-phone hero-phone-left"><img class="hero-shot" src="assets/screen-meal-plan.jpg" alt="Nuri meal plan: your whole week planned, breakfast to snacks, matched to your condition." width="640" height="1387"></div>
+        <div class="hero-phone hero-phone-center"><img class="hero-shot" src="assets/screen-feel-good.jpg" alt="Nuri home: food that feels good to you. Recipes for PCOS, endometriosis, IBS and more, by registered dietitians." width="640" height="1387"></div>
+        <div class="hero-phone hero-phone-right"><img class="hero-shot" src="assets/screen-discover.jpg" alt="Nuri discover: recipes made for your body, browsable by meal, condition and diet." width="640" height="1387"></div>
       </div>
     </div>
   </section>
 
   <section class="mission" id="why"><div class="container narrow"><p class="eyebrow">WHY NURI</p><h2>Good food, grounded in <em>real science.</em></h2><div class="mission-intro"><p>Nutrition advice shouldn't mean endless Googling, confusing wellness claims, or expensive appointments just to figure out what to eat.</p><p>Nuri brings condition-specific recipes created with registered dietitians into one place — so eating for your health feels a little less complicated.</p></div><div class="principles-grid"><article class="principle"><span>01</span><div class="accent-rule"></div><h3>Clinically grounded</h3><p>Recipes come from or are reviewed by registered dietitians — not wellness influencers.</p></article><article class="principle"><span>02</span><div class="accent-rule"></div><h3>Condition-specific</h3><p>Support for PCOS, endometriosis, insulin resistance, gut health, hormones and more.</p></article><article class="principle"><span>03</span><div class="accent-rule"></div><h3>Actually delicious</h3><p>Because eating for your health should still feel like eating food you genuinely want.</p></article></div><div class="mission-condition-pills" aria-label="Health areas Nuri supports"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone support</span><span>More to come</span></div></div></section>
+
 
   <section class="product-showcase" id="recipes"><div class="container product-grid"><div class="product-copy"><p class="eyebrow">YOUR NURI</p><h2>Recipes that consider more than just <em>what sounds healthy.</em></h2><p>Tell Nuri what you're managing, what you like to eat, and what your day looks like. We help you find meals that make sense for your goals and your real life.</p><div class="condition-pills"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone balance</span></div></div><div class="feature-phone-wrap feature-tablet-wrap"><div class="feature-tablet"><div class="tablet-camera"></div><div class="feature-tablet-screen"><div class="tablet-recipe-layout"><div class="tablet-photo feature-photo"><img src="assets/taco_bowl.jpg" alt="Southwest Cottage Cheese Taco Bowl"></div><div class="tablet-content"><span class="tiny-pill">✓ Fits You</span><h3>Southwest Cottage Cheese Taco Bowl</h3><p>Meredith Brandt, MS, RD</p><div class="mini-rating">★★★★★ <span>4.9 · 186 reviews</span></div><div class="mini-info"><div><b>20 min</b><span>Time</span></div><div><b>8</b><span>Ingredients</span></div><div><b>Easy</b><span>Difficulty</span></div></div><div class="tablet-subcard"><div class="tablet-subcard-thumb"><img src="assets/sweet_potato_hash.jpg" alt="Sweet Potato Egg Hash"></div><div><strong>Sweet Potato Egg Hash</strong><span>Also on Nuri · 20 min · Easy</span></div></div></div></div></div></div></div></section>
 
@@ -161,7 +137,7 @@
     </div>
   </section>
 
-  <section class="final-cta" id="get-app"><div class="container cta-box"><p class="eyebrow light">NURI</p><h2>Food should support your life.<br><em>Not take it over.</em></h2><p>Personalized recipes, weekly planning, shopping, and nutrition support built around the health conditions women actually manage. The Nuri app is launching soon.</p><span class="btn btn-soon btn-soon-light">Coming soon</span><a class="cta-sub-link" href="#chronically">Join the newsletter to hear when we launch →</a></div></section>
+  <section class="final-cta" id="get-app"><div class="container cta-box"><p class="eyebrow light">NURI</p><h2>Food should support your life.<br><em>Not take it over.</em></h2><p>Personalized recipes, weekly planning, shopping, and nutrition support built around the health conditions women actually manage. Now on the App Store.</p><a class="btn btn-light btn-store" href="https://apps.apple.com/us/app/nuri-recipes/id6808323074" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download on the App Store</a><a class="cta-sub-link" href="#chronically">Or join Chronically, our newsletter →</a></div></section>
 </main>
 
 <footer class="footer"><div class="container footer-grid"><a class="brand footer-brand" href="#top">nuri<span>.</span></a><p>Food that works for your body.</p><div class="footer-links"><a href="#why">Why Nuri</a><a href="#recipes">Recipes</a><a href="chronically.html">Chronically</a><a href="#why">About</a><a href="/for-clinics">For clinics</a><a href="mailto:join@nurirecipes.com?subject=Working%20with%20Nuri">For RDs</a><a href="privacy.html">Privacy</a><a href="/pcos-recipes">PCOS recipes</a><a href="/endometriosis-recipes">Endometriosis recipes</a><a href="/gut-health-recipes">Gut health recipes</a></div></div></footer>
