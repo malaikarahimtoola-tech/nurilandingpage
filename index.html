@@ -28,11 +28,18 @@
     .brand-logo img{display:block;height:36px;width:auto;max-width:none}
     @media(max-width:760px){.brand-logo img{height:30px}}
     /* App Store buttons */
-    /* Hero: real App Store screens in place of the HTML phone mockups */
-    .hero-real-ui.hero-shots{margin-right:0}
-    .hero-shots .hero-phone-left{left:10px}.hero-shots .hero-phone-right{right:10px}
-    .hero-shots .hero-shot{display:block;width:255px;height:auto;border-radius:30px;box-shadow:0 24px 52px rgba(28,27,24,.18)}
-    @media(max-width:760px){.hero-shots .hero-shot{width:250px}}
+    /* Hero + Your Nuri: real app screens cut out from the App Store images */
+    .hero-real-ui.hero-shots{margin-right:0;min-height:600px}
+    .hero-shots .hero-phone{bottom:20px}
+    .hero-shots .hero-phone-left{left:0}.hero-shots .hero-phone-right{right:0}
+    .hero-shots .hero-shot{display:block;width:300px;height:auto}
+    .hero-shots .hero-phone-center .hero-shot{width:330px}
+    .hero-shots .hero-phone,.feature-shot-wrap{filter:drop-shadow(0 22px 30px rgba(28,27,24,.14))}
+    .phone-cutout{-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent)}
+    .feature-shot-wrap{display:flex;justify-content:center;align-items:center}
+    .feature-shot-wrap img{display:block;width:min(420px,100%);height:auto}
+    @media(max-width:1050px){.hero-shots .hero-shot{width:270px}.hero-shots .hero-phone-center .hero-shot{width:300px}}
+    @media(max-width:760px){.hero-real-ui.hero-shots{min-height:420px}.hero-shots .hero-phone-left{left:-70px}.hero-shots .hero-phone-right{right:-70px}.hero-shots .hero-shot{width:210px}.hero-shots .hero-phone-center .hero-shot{width:250px}.hero-real-ui.hero-shots .hero-phone-center{transform:translateX(-50%)}.hero-real-ui.hero-shots .hero-phone-left{left:-60px;transform:rotate(-5deg)}.hero-real-ui.hero-shots .hero-phone-right{right:-60px;transform:rotate(5deg)}}
     .btn-store{gap:10px}
     .btn-store svg{width:18px;height:18px;flex:0 0 18px}
     .cta-sub-link{display:block;margin-top:16px;color:#fff;opacity:.85;text-decoration:underline;font-size:14px}
@@ -68,9 +75,9 @@
       </div>
 
       <div class="hero-visual hero-real-ui hero-shots" aria-label="Nuri app screens">
-        <div class="hero-phone hero-phone-left"><img class="hero-shot" src="assets/screen-meal-plan.jpg" alt="Nuri meal plan: your whole week planned, breakfast to snacks, matched to your condition." width="640" height="1387"></div>
-        <div class="hero-phone hero-phone-center"><img class="hero-shot" src="assets/screen-feel-good.jpg" alt="Nuri home: food that feels good to you. Recipes for PCOS, endometriosis, IBS and more, by registered dietitians." width="640" height="1387"></div>
-        <div class="hero-phone hero-phone-right"><img class="hero-shot" src="assets/screen-discover.jpg" alt="Nuri discover: recipes made for your body, browsable by meal, condition and diet." width="640" height="1387"></div>
+        <div class="hero-phone hero-phone-left"><img class="hero-shot phone-cutout" src="assets/phone-check-in.webp" alt="Nuri meal check-in: log what you ate and how you feel, and find your triggers." width="720" height="1088"></div>
+        <div class="hero-phone hero-phone-center"><img class="hero-shot phone-cutout" src="assets/phone-meal-plan.webp" alt="Nuri meal plan: your whole week planned, breakfast to snacks, matched to your condition." width="720" height="1082"></div>
+        <div class="hero-phone hero-phone-right"><img class="hero-shot phone-cutout" src="assets/phone-grocery-list.webp" alt="Nuri grocery list: your meal plan becomes one shopping list, with amounts added up for you." width="720" height="1082"></div>
       </div>
     </div>
   </section>
@@ -78,7 +85,7 @@
   <section class="mission" id="why"><div class="container narrow"><p class="eyebrow">WHY NURI</p><h2>Good food, grounded in <em>real science.</em></h2><div class="mission-intro"><p>Nutrition advice shouldn't mean endless Googling, confusing wellness claims, or expensive appointments just to figure out what to eat.</p><p>Nuri brings condition-specific recipes created with registered dietitians into one place — so eating for your health feels a little less complicated.</p></div><div class="principles-grid"><article class="principle"><span>01</span><div class="accent-rule"></div><h3>Clinically grounded</h3><p>Recipes come from or are reviewed by registered dietitians — not wellness influencers.</p></article><article class="principle"><span>02</span><div class="accent-rule"></div><h3>Condition-specific</h3><p>Support for PCOS, endometriosis, insulin resistance, gut health, hormones and more.</p></article><article class="principle"><span>03</span><div class="accent-rule"></div><h3>Actually delicious</h3><p>Because eating for your health should still feel like eating food you genuinely want.</p></article></div><div class="mission-condition-pills" aria-label="Health areas Nuri supports"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone support</span><span>More to come</span></div></div></section>
 
 
-  <section class="product-showcase" id="recipes"><div class="container product-grid"><div class="product-copy"><p class="eyebrow">YOUR NURI</p><h2>Recipes that consider more than just <em>what sounds healthy.</em></h2><p>Tell Nuri what you're managing, what you like to eat, and what your day looks like. We help you find meals that make sense for your goals and your real life.</p><div class="condition-pills"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone balance</span></div></div><div class="feature-phone-wrap feature-tablet-wrap"><div class="feature-tablet"><div class="tablet-camera"></div><div class="feature-tablet-screen"><div class="tablet-recipe-layout"><div class="tablet-photo feature-photo"><img src="assets/taco_bowl.jpg" alt="Southwest Cottage Cheese Taco Bowl"></div><div class="tablet-content"><span class="tiny-pill">✓ Fits You</span><h3>Southwest Cottage Cheese Taco Bowl</h3><p>Meredith Brandt, MS, RD</p><div class="mini-rating">★★★★★ <span>4.9 · 186 reviews</span></div><div class="mini-info"><div><b>20 min</b><span>Time</span></div><div><b>8</b><span>Ingredients</span></div><div><b>Easy</b><span>Difficulty</span></div></div><div class="tablet-subcard"><div class="tablet-subcard-thumb"><img src="assets/sweet_potato_hash.jpg" alt="Sweet Potato Egg Hash"></div><div><strong>Sweet Potato Egg Hash</strong><span>Also on Nuri · 20 min · Easy</span></div></div></div></div></div></div></div></section>
+  <section class="product-showcase" id="recipes"><div class="container product-grid"><div class="product-copy"><p class="eyebrow">YOUR NURI</p><h2>Recipes that consider more than just <em>what sounds healthy.</em></h2><p>Tell Nuri what you're managing, what you like to eat, and what your day looks like. We help you find meals that make sense for your goals and your real life.</p><div class="condition-pills"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone balance</span></div></div><div class="feature-shot-wrap"><img class="phone-cutout" src="assets/phone-discover.webp" alt="Nuri discover: browse recipes by meal, condition and diet, with every recipe tagged for what it supports." width="720" height="1222" loading="lazy"></div></div></section>
 
   <section class="chronically-section" id="chronically">
     <div class="container chronically-shell">
