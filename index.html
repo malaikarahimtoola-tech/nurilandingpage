@@ -28,18 +28,17 @@
     .brand-logo img{display:block;height:36px;width:auto;max-width:none}
     @media(max-width:760px){.brand-logo img{height:30px}}
     /* App Store buttons */
-    /* Hero + Your Nuri: real app screens cut out from the App Store images */
-    .hero-real-ui.hero-shots{margin-right:0;min-height:600px}
+    /* Hero + Your Nuri: real app screenshots in a simple phone frame */
+    .hero-real-ui.hero-shots{margin-right:0;min-height:640px}
     .hero-shots .hero-phone{bottom:20px}
-    .hero-shots .hero-phone-left{left:0}.hero-shots .hero-phone-right{right:0}
-    .hero-shots .hero-shot{display:block;width:300px;height:auto}
-    .hero-shots .hero-phone-center .hero-shot{width:330px}
-    .hero-shots .hero-phone,.feature-shot-wrap{filter:drop-shadow(0 22px 30px rgba(28,27,24,.14))}
-    .phone-cutout{-webkit-mask-image:linear-gradient(to bottom,#000 82%,transparent);mask-image:linear-gradient(to bottom,#000 82%,transparent)}
+    .hero-shots .hero-phone-left{left:10px}.hero-shots .hero-phone-right{right:10px}
+    .shot-frame{width:255px;background:#1c1b18;border:9px solid #1c1b18;border-radius:46px;overflow:hidden;box-shadow:0 26px 54px rgba(28,27,24,.18)}
+    .shot-frame img{display:block;width:100%;height:auto;border-radius:37px}
+    .hero-shots .hero-phone-center .shot-frame{width:280px}
     .feature-shot-wrap{display:flex;justify-content:center;align-items:center}
-    .feature-shot-wrap img{display:block;width:min(420px,100%);height:auto}
-    @media(max-width:1050px){.hero-shots .hero-shot{width:270px}.hero-shots .hero-phone-center .hero-shot{width:300px}}
-    @media(max-width:760px){.hero-real-ui.hero-shots{min-height:420px}.hero-shots .hero-phone-left{left:-70px}.hero-shots .hero-phone-right{right:-70px}.hero-shots .hero-shot{width:210px}.hero-shots .hero-phone-center .hero-shot{width:250px}.hero-real-ui.hero-shots .hero-phone-center{transform:translateX(-50%)}.hero-real-ui.hero-shots .hero-phone-left{left:-60px;transform:rotate(-5deg)}.hero-real-ui.hero-shots .hero-phone-right{right:-60px;transform:rotate(5deg)}}
+    .feature-shot-wrap .shot-frame{width:300px}
+    @media(max-width:1050px){.shot-frame{width:230px}.hero-shots .hero-phone-center .shot-frame{width:255px}}
+    @media(max-width:760px){.hero-real-ui.hero-shots{min-height:470px}.shot-frame{width:190px;border-width:7px;border-radius:34px}.shot-frame img{border-radius:27px}.hero-shots .hero-phone-center .shot-frame{width:215px}.hero-real-ui.hero-shots .hero-phone-center{transform:translateX(-50%)}.hero-real-ui.hero-shots .hero-phone-left{left:-50px;transform:rotate(-5deg)}.hero-real-ui.hero-shots .hero-phone-right{right:-50px;transform:rotate(5deg)}.feature-shot-wrap .shot-frame{width:250px}}
     .btn-store{gap:10px}
     .btn-store svg{width:18px;height:18px;flex:0 0 18px}
     .cta-sub-link{display:block;margin-top:16px;color:#fff;opacity:.85;text-decoration:underline;font-size:14px}
@@ -75,9 +74,9 @@
       </div>
 
       <div class="hero-visual hero-real-ui hero-shots" aria-label="Nuri app screens">
-        <div class="hero-phone hero-phone-left"><img class="hero-shot phone-cutout" src="assets/phone-check-in.webp" alt="Nuri meal check-in: log what you ate and how you feel, and find your triggers." width="720" height="1088"></div>
-        <div class="hero-phone hero-phone-center"><img class="hero-shot phone-cutout" src="assets/phone-meal-plan.webp" alt="Nuri meal plan: your whole week planned, breakfast to snacks, matched to your condition." width="720" height="1082"></div>
-        <div class="hero-phone hero-phone-right"><img class="hero-shot phone-cutout" src="assets/phone-grocery-list.webp" alt="Nuri grocery list: your meal plan becomes one shopping list, with amounts added up for you." width="720" height="1082"></div>
+        <div class="hero-phone hero-phone-left"><div class="shot-frame"><img src="assets/app-log.jpg" alt="Nuri meal check-in: log what you ate and how you feel" width="640" height="1391"></div></div>
+        <div class="hero-phone hero-phone-center"><div class="shot-frame"><img src="assets/app-meal-plan.jpg" alt="Nuri meal plan for the week, with breakfast and lunch planned" width="640" height="1391"></div></div>
+        <div class="hero-phone hero-phone-right"><div class="shot-frame"><img src="assets/app-saved.jpg" alt="Nuri saved recipes, including High Fibre Smoothie and Pumpkin Mac and Cheese" width="640" height="1391"></div></div>
       </div>
     </div>
   </section>
@@ -85,7 +84,7 @@
   <section class="mission" id="why"><div class="container narrow"><p class="eyebrow">WHY NURI</p><h2>Good food, grounded in <em>real science.</em></h2><div class="mission-intro"><p>Nutrition advice shouldn't mean endless Googling, confusing wellness claims, or expensive appointments just to figure out what to eat.</p><p>Nuri brings condition-specific recipes created with registered dietitians into one place — so eating for your health feels a little less complicated.</p></div><div class="principles-grid"><article class="principle"><span>01</span><div class="accent-rule"></div><h3>Clinically grounded</h3><p>Recipes come from or are reviewed by registered dietitians — not wellness influencers.</p></article><article class="principle"><span>02</span><div class="accent-rule"></div><h3>Condition-specific</h3><p>Support for PCOS, endometriosis, insulin resistance, gut health, hormones and more.</p></article><article class="principle"><span>03</span><div class="accent-rule"></div><h3>Actually delicious</h3><p>Because eating for your health should still feel like eating food you genuinely want.</p></article></div><div class="mission-condition-pills" aria-label="Health areas Nuri supports"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone support</span><span>More to come</span></div></div></section>
 
 
-  <section class="product-showcase" id="recipes"><div class="container product-grid"><div class="product-copy"><p class="eyebrow">YOUR NURI</p><h2>Recipes that consider more than just <em>what sounds healthy.</em></h2><p>Tell Nuri what you're managing, what you like to eat, and what your day looks like. We help you find meals that make sense for your goals and your real life.</p><div class="condition-pills"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone balance</span></div></div><div class="feature-shot-wrap"><img class="phone-cutout" src="assets/phone-discover.webp" alt="Nuri discover: browse recipes by meal, condition and diet, with every recipe tagged for what it supports." width="720" height="1222" loading="lazy"></div></div></section>
+  <section class="product-showcase" id="recipes"><div class="container product-grid"><div class="product-copy"><p class="eyebrow">YOUR NURI</p><h2>Recipes that consider more than just <em>what sounds healthy.</em></h2><p>Tell Nuri what you're managing, what you like to eat, and what your day looks like. We help you find meals that make sense for your goals and your real life.</p><div class="condition-pills"><span>PCOS / PMOS</span><span>Endometriosis</span><span>Insulin resistance</span><span>Gut health</span><span>Hormone balance</span></div></div><div class="feature-shot-wrap"><div class="shot-frame"><img src="assets/app-discover.jpg" alt="Nuri discover: browse recipes by meal, with recipes for you" width="640" height="1391" loading="lazy"></div></div></div></section>
 
   <section class="chronically-section" id="chronically">
     <div class="container chronically-shell">
